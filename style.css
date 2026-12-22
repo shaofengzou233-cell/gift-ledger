@@ -10,5 +10,4 @@ main { width: min(100%, 390px); border: 1px solid #d5e4e0; border-radius: 22px; 
 h1 { margin: 14px 0 6px; font-size: 1.9rem; }
 p { margin: 0; color: #3e625b; }
 a { display: block; margin-top: 20px; border-radius: 10px; background: #075c4d; color: #fff; text-decoration: none; text-align: center; font-weight: 650; padding: 12px; }
-a[hidden] { display: none; }
 a:focus-visible { outline: 3px solid #279f83; outline-offset: 3px; }
